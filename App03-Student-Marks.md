@@ -38,6 +38,16 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ![App03](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/app03test2.png)
 
+## Blackbox Testing
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | 0 = Grade F | Input = "10" | Grade F - Fail | Grade F - Fail | |
+| 02 | 50 = Grade C | choice = "50" | Grade C - II-2 | Grade C - II-2 | |
+| 03 | 100 = Grade A  | choice = "98" | Grade A - 1st | Grade A - 1st | |
+| 04 | Invalid unit when entering > 100 for marks | choice = "101" | Error Message | Error Message | "Number must be between 0-100" |
+| 05 | Invalid unit when entering < 0 for marks | choice = "-10" | Error Message | Error Message | "Number must be between 0-100" |
+| 06 | Invalid unit when entering marks | choice = "twelve" | Error Message | Error Message | "INVALID NUMBER" |
+
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
