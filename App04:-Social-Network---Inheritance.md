@@ -51,7 +51,7 @@ The user can:-
 
 4. Display all the posts within a timeframe.
 
-![Timeframe](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/timeframe.pngg)
+![Timeframe](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/timeframe.png)
 
 
 5. Display all the posts of a particular author
