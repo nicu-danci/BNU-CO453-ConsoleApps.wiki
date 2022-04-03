@@ -25,14 +25,56 @@ The user can:-
 ## Outstanding Features
 9. Web Version or Web Front End
 10. Save posts in a database
+
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+
+![Usr Case Diagram](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/app4UCD.png)
+
 ### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+
+![Class Diagram](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/app4ClassDiagram.png)
+
 ## Testing (18 marks)
-*Just add a screen shot of the 9 features listed*
+
+1. Add a message Post to the list of posts.
+
+![Post a message](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/post.png)
+
+2. Add a photo or image Post to the list of posts.
+
+![Post a image](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/postimage.png)
+
+3. Display all the posts with their comments and likes
+
+![Display Posts](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/displayposts.png)
+
+4. Use inheritance for all posts
+
+![Class Diagram](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/app4ClassDiagram.png)
+
+## Advanced Features
+
+5. Display all the posts of a particular author
+
+![Display particular author](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/displayuser.png)
+
+6. Remove a particular post.
+
+![Remove a post](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/remove.png)
+
+7. Add comments to a particular post.
+
+![Comment](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/comment.png)
+
+8. Like and unlike a particular post.
+
+![Like](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/like.png)
+
+![Remove Like](https://github.com/nicu-danci/BNU-CO453-ConsoleApps/blob/master/ConsoleAppProject/Images/unlike.png)
+
+
+
 ### Black Box Testing
 *NONE*
 ## Evaluation (10 Marks)
