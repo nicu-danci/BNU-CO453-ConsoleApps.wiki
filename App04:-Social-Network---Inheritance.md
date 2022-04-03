@@ -86,20 +86,19 @@ The user can:-
 | 01 | Post an Message | Message= "Welcome to my social app." | Message Posted | Message Posted| |
 | 02 | Post an Image | Image= "sunshine.jpeg"   | Message Posted| Message Posted|  |
 | 03 | Display All Post | No data entered | Ouput all post | Ouput all post |  |
-| 04 | Display all the posts for a timeframe | Date="march" | Ouput all post from march | Ouput all post from march |  |
+| 04 | Display all the posts for a timeframe | 01.02.22 - 04.04.22 | Ouput all post from timeframe | Ouput all post from timeframe |  |
 | 05 | Display all the posts of a particular author | Author= "Nick" | Ouput all post by Nick | Ouput all post by Nick |  |
-| 06 | Remove a particular post | id=2 | removed post | removed post |  |
+| 06 | Remove a particular post | remove post with id=2 | removed post | removed post |  |
 | 07 | Adding comment to post | comment= "Wow. Really nice." | comment posted | comment posted |  |
 | 08 | Like a post | enter "like" | post liked, like plus 1 | post liked, like plus 1|  |
 | 09 | unlike post with 0 like| unlike| no changes | no changes |  |
 
 
 ## Evaluation (10 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
 
+1. Improvement: Make a web version 
+2. Improvement: Share content with other users.
+3. Improvement: Send private message between users. 
+4. Improvement: Post videos
+5. Improvement: Display the most liked/comented posts of the day/week/month.
 
