@@ -83,18 +83,15 @@ The user can:-
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Post an Message | Message= "Good Evening!" | Message Posted | Message Posted| Pass|
-| 02 | Post an Image | Image= "lol.jpg" Caption= "So Funny :D"| Message Posted| Message Posted| Pass |
-| 03 | Display All Post | No data entered | Ouput all post | Ouput all post | Pass |
-| 04 | Display all the posts for a date/time period | Date="march" | Ouput all post from march | Ouput all post from march | Pass |
-| 05 | Display all the posts of a particular author | Author= "Nerizza" | Ouput all post by Nerizza | Ouput all post by Nerizza | Pass |
-| 06 | Remove a particular post | id=2 | removed post | removed post | Pass |
-| 07 | Adding comment to post 1 | comment= "Hello there" | comment posted | comment posted | Pass |
-| 08 | Like post 3| enter "like" | post liked, like plus 1 | post liked, like plus 1| Pass |
-| 09 | Enter a invalid number for a post| id = 0| error message | error message | Pass |
-| 10 | Enter a invalid number for a post| id = -1 | error message | error message | Pass |
-| 11 | Enter a invalid choice for a like| date entered= 1| error message | error message | Pass |
-| 12 | unlike post with 0 like| unlike| no changes | no changes | Pass |
+| 01 | Post an Message | Message= "Welcome to my social app." | Message Posted | Message Posted| |
+| 02 | Post an Image | Image= "sunshine.jpeg"   | Message Posted| Message Posted|  |
+| 03 | Display All Post | No data entered | Ouput all post | Ouput all post |  |
+| 04 | Display all the posts for a timeframe | Date="march" | Ouput all post from march | Ouput all post from march |  |
+| 05 | Display all the posts of a particular author | Author= "Nick" | Ouput all post by Nick | Ouput all post by Nick |  |
+| 06 | Remove a particular post | id=2 | removed post | removed post |  |
+| 07 | Adding comment to post | comment= "Wow. Really nice." | comment posted | comment posted |  |
+| 08 | Like a post | enter "like" | post liked, like plus 1 | post liked, like plus 1|  |
+| 09 | unlike post with 0 like| unlike| no changes | no changes |  |
 
 
 ## Evaluation (10 Marks)
